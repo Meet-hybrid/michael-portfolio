@@ -49,6 +49,12 @@ export default function Experience() {
                   <a href={o.link} target="_blank" rel="noreferrer">{o.link.replace('https://', '')}</a>
                 </>
               )}
+              {o.live && (
+                <>
+                  {' · Live: '}
+                  <a href={o.live} target="_blank" rel="noreferrer">{o.live.replace('https://', '')}</a>
+                </>
+              )}
             </span>
           </motion.div>
         ))}

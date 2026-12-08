@@ -192,6 +192,7 @@ export const openSource = [
   {
     text: "Soroban Forge — creator and maintainer of a six-module Soroban (Rust) smart-contract library for the Stellar ecosystem; accepted into the Drips Wave / Stellar Wave Program (Sep 2026).",
     link: "https://github.com/Meet-hybrid/soroban-forge",
+    live: "https://soroban-forge.vercel.app",
   },
 ];
 
